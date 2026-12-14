@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pilih program belajar dan lihat estimasi paket serta biaya Cakrawala EduCentre.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Paket &amp; Biaya — Cakrawala EduCentre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="transactions.css">
+  <link rel="stylesheet" href="chat-system.css">
+  <script src="app.js" defer></script>
+  <script src="biaya.js" defer></script>
+  <script src="chat-widget.js" defer></script>
+</head>
+<body class="transaction-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html#beranda" aria-label="Cakrawala EduCentre, beranda">
+        <img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <div class="nav-links">
+          <a class="nav-link" href="index.html#beranda">Beranda</a>
+          <div class="nav-item">
+            <button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Tentang <i class="bx bx-chevron-down" aria-hidden="true"></i></button>
+            <div class="nav-dropdown">
+              <a href="index.html#tentang-kami">Profil Kami</a>
+              <a href="index.html#legalitas">Legalitas Perusahaan</a>
+              <a href="index.html#keunggulan">Keunggulan</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Program <i class="bx bx-chevron-down" aria-hidden="true"></i></button>
+            <div class="nav-dropdown">
+              <a href="index.html#program">Program &amp; Layanan</a>
+              <a href="index.html#pengajar">Pengajar</a>
+              <a href="index.html#area">Kerja Sama Sekolah</a>
+              <a href="biaya.html" aria-current="page">Paket &amp; Biaya</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Informasi <i class="bx bx-chevron-down" aria-hidden="true"></i></button>
+            <div class="nav-dropdown">
+              <a href="index.html#testimoni">Testimoni</a>
+              <a href="index.html#artikel">Artikel &amp; Berita</a>
+            </div>
+          </div>
+          <a class="nav-link" href="index.html#toko">Toko</a>
+        </div>
+        <div class="nav-actions">
+          <a class="button button-primary button-small" href="#daftar-paket">Pilih Program <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pricing-hero">
+      <div class="container pricing-hero-inner">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> PROGRAM CAKRAWALA EDUCENTRE</span>
+        <h1>Paket belajar yang sesuai <span>dengan kebutuhanmu.</span></h1>
+        <p>Temukan program dan estimasi biaya belajar. Rincian akhir untuk program tertentu akan dikonfirmasi oleh tim Cakrawala sebelum pendaftaran.</p>
+        <div class="pricing-trust-row">
+          <span><i class="bx bx-check-circle" aria-hidden="true"></i> Online &amp; offline</span>
+          <span><i class="bx bx-check-circle" aria-hidden="true"></i> Pilihan jenjang fleksibel</span>
+          <span><i class="bx bx-check-circle" aria-hidden="true"></i> Konsultasi bersama tim</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-main section-pad" id="daftar-paket">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> TEMUKAN PROGRAM</span>
+          <h2>Pilih paket &amp; <span>biaya belajar</span></h2>
+          <p>Gunakan filter untuk menemukan program yang cocok. Untuk Les Privat Personal, pilih wilayah, jenjang, dan jumlah pertemuan untuk melihat estimasi biaya.</p>
+        </div>
+
+        <form class="pricing-filter" id="pricing-filter">
+          <div class="filter-topline">
+            <div>
+              <span class="filter-kicker">FILTER KEBUTUHAN</span>
+              <h3>Sesuaikan pilihan belajar</h3>
+            </div>
+            <span class="filter-icon"><i class="bx bx-slider-alt" aria-hidden="true"></i></span>
+          </div>
+          <div class="filter-grid">
+            <label class="field">
+              <span>Metode belajar</span>
+              <select id="filter-mode">
+                <option value="">Online atau offline</option>
+                <option value="online">Online</option>
+                <option value="offline">Offline / tatap muka</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Jenjang pendidikan</span>
+              <select id="filter-level">
+                <option value="">Semua jenjang</option>
+                <option value="pre-school">Pre School / TK</option>
+                <option value="sd">SD / MI</option>
+                <option value="smp">SMP / MTs</option>
+                <option value="sma">SMA / SMK / MA</option>
+                <option value="alumni">Gap year / Alumni</option>
+                <option value="university">Perguruan Tinggi</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Program</span>
+              <select id="filter-program">
+                <option value="">Semua program</option>
+                <option value="les-privat">Les Privat Personal</option>
+                <option value="bimbel">Bimbel Pintar Cakrawala</option>
+                <option value="bahasa">English &amp; International Course</option>
+                <option value="seleksi">Persiapan PTN &amp; Kedinasan</option>
+                <option value="khusus">Program Khusus Cakrawala</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Kurikulum (opsional)</span>
+              <select id="filter-curriculum">
+                <option value="">Belum ditentukan</option>
+                <option value="merdeka">Kurikulum Merdeka</option>
+                <option value="nasional">Kurikulum Nasional</option>
+                <option value="internasional">Kurikulum Internasional</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Kelas siswa (opsional)</span>
+              <input id="filter-grade" type="text" maxlength="60" placeholder="Contoh: Kelas 5 SD">
+            </label>
+            <label class="field">
+              <span>Jumlah siswa</span>
+              <select id="filter-students">
+                <option value="1">1 siswa</option>
+                <option value="2-3">2–3 siswa</option>
+                <option value="4+">4 siswa atau lebih</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Target durasi</span>
+              <select id="filter-duration">
+                <option value="fleksibel">Fleksibel / konsultasi</option>
+                <option value="1-3-bulan">1–3 bulan</option>
+                <option value="3-6-bulan">3–6 bulan</option>
+                <option value="lebih-6-bulan">Lebih dari 6 bulan</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Provinsi (opsional)</span>
+              <input id="filter-province" type="text" maxlength="80" placeholder="Provinsi">
+            </label>
+            <label class="field">
+              <span>Kabupaten / kota (opsional)</span>
+              <input id="filter-city" type="text" maxlength="100" placeholder="Kabupaten / kota">
+            </label>
+          </div>
+          <div class="filter-actions">
+            <button class="button button-primary" type="submit"><i class="bx bx-search" aria-hidden="true"></i> Tampilkan Program</button>
+            <button class="filter-reset" type="reset">Reset filter</button>
+          </div>
+        </form>
+
+        <div class="package-heading-row">
+          <div>
+            <span class="filter-kicker">PROGRAM TERSEDIA</span>
+            <h2>Pilih program belajar</h2>
+            <p id="package-result-note" aria-live="polite">Memuat program...</p>
+          </div>
+          <span class="package-count" id="package-count" aria-live="polite">Memuat...</span>
+        </div>
+        <div class="package-grid" id="package-grid" aria-live="polite">
+          <div class="package-loading">Program sedang dimuat...</div>
+        </div>
+
+        <aside class="pricing-help">
+          <span class="pricing-help-icon"><i class="bx bx-message-rounded-dots" aria-hidden="true"></i></span>
+          <div>
+            <h3>Butuh bantuan memilih program?</h3>
+            <p>Hubungi tim Cakrawala untuk konsultasi program dan konfirmasi rincian biaya.</p>
+          </div>
+          <a class="button button-outline" href="https://wa.me/6281324868790" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp" aria-hidden="true"></i> Konsultasi via WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html#beranda"><img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama"></a>
+        <p>Layanan edukasi personal, inovatif, dan terpadu untuk meraih prestasi terbaikmu bersama PT Indo Prestasi Utama.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Jelajahi</h3>
+        <a href="index.html#beranda">Beranda</a>
+        <a href="index.html#tentang-kami">Tentang Kami</a>
+        <a href="biaya.html">Paket &amp; Biaya</a>
+      </div>
+      <div class="footer-column">
+        <h3>Program</h3>
+        <a href="biaya.html?program=les-privat">Les Privat</a>
+        <a href="biaya.html?program=bimbel">Bimbel Pintar</a>
+        <a href="biaya.html?program=seleksi">Persiapan Seleksi</a>
+      </div>
+      <div class="footer-column footer-contact">
+        <h3>Hubungi kami</h3>
+        <a href="mailto:cakrawalaeducentre@gmail.com">cakrawalaeducentre@gmail.com</a>
+        <a href="https://wa.me/6281324868790"><i class="bx bxl-whatsapp" aria-hidden="true"></i> 0813-2486-8790</a>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 PT Indo Prestasi Utama — Cakrawala EduCentre.</span></div>
+  </footer>
+</body>
+</html>

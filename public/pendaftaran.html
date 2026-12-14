@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulir pendaftaran program belajar Cakrawala EduCentre.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Form Pendaftaran — Cakrawala EduCentre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="transactions.css">
+  <script src="app.js" defer></script><script src="pendaftaran.js" defer></script>
+  <link rel="stylesheet" href="chat-system.css">
+  <script src="chat-widget.js" defer></script>
+</head>
+<body class="transaction-page">
+<header class="site-header">
+  <nav class="navbar container" aria-label="Navigasi utama">
+    <a class="brand" href="index.html#beranda" aria-label="Cakrawala EduCentre, beranda"><img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Buka menu"><span></span><span></span><span></span></button>
+    <div class="nav-menu" id="primary-menu">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html#beranda">Beranda</a>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Tentang <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#tentang-kami">Profil Kami</a><a href="index.html#keunggulan">Keunggulan</a><a href="index.html#legalitas">Legalitas Perusahaan</a></div></div>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Program <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#program">Program &amp; Layanan</a><a href="biaya.html">Paket &amp; Biaya</a><a href="index.html#pengajar">Pengajar</a><a href="index.html#area">Kerja Sama Sekolah</a></div></div>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Informasi <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#testimoni">Testimoni</a><a href="index.html#artikel">Artikel &amp; Berita</a></div></div>
+        <a class="nav-link" href="index.html#toko">Toko</a>
+      </div>
+      <div class="nav-actions"><a class="button button-primary button-small" href="biaya.html">Mulai Belajar <span aria-hidden="true">→</span></a></div>
+    </div>
+  </nav>
+</header>
+<main class="form-page-main">
+  <section class="form-page-hero"><div class="container">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> FORMULIR PENDAFTARAN</span>
+    <h1>Mulai langkah belajar <span>bersama Cakrawala.</span></h1>
+    <p>Lengkapi informasi orang tua/wali dan siswa. Tim Cakrawala akan menggunakan informasi ini untuk memahami kebutuhan belajar dan menindaklanjuti pilihan program.</p>
+    <div class="flow-steps"><span class="flow-step done"><b>1</b> Pilih paket</span><i class="bx bx-chevron-right"></i><span class="flow-step active"><b>2</b> Isi formulir</span><i class="bx bx-chevron-right"></i><span class="flow-step"><b>3</b> Pembayaran</span></div>
+  </div></section>
+  <section class="section-pad registration-section"><div class="container registration-layout">
+    <form id="registration-form" class="registration-form">
+      <div class="form-section-heading"><span class="filter-kicker">DATA PENDAFTARAN</span><h2>Informasi orang tua / wali</h2><p>Kontak yang dapat dihubungi oleh tim Cakrawala.</p></div>
+      <div class="form-grid">
+        <label class="field"><span>Nama orang tua / wali <b>*</b></span><input name="parentName" required maxlength="100" autocomplete="name" placeholder="Nama lengkap"></label>
+        <label class="field"><span>Nomor WhatsApp <b>*</b></span><input name="parentPhone" required inputmode="tel" maxlength="20" autocomplete="tel" placeholder="08xxxxxxxxxx"></label>
+        <label class="field field-wide"><span>Email</span><input name="parentEmail" type="email" maxlength="150" autocomplete="email" placeholder="nama@email.com"></label>
+      </div>
+      <div class="form-section-heading form-section-spaced"><span class="filter-kicker">DATA SISWA</span><h2>Informasi siswa</h2></div>
+      <div class="form-grid">
+        <label class="field"><span>Nama lengkap siswa <b>*</b></span><input name="studentName" required maxlength="100" placeholder="Nama siswa"></label>
+        <label class="field"><span>Jenjang pendidikan <b>*</b></span><select name="level" required><option value="">Pilih jenjang</option><option value="pre-school">Pre School / TK</option><option value="sd">SD / MI</option><option value="smp">SMP / MTs</option><option value="sma">SMA / SMK / MA</option><option value="alumni">Gap year / Alumni</option><option value="university">Perguruan Tinggi</option></select></label>
+        <label class="field"><span>Kelas saat ini</span><input name="grade" maxlength="60" placeholder="Contoh: Kelas 5 SD"></label>
+        <label class="field"><span>Mata pelajaran / fokus belajar</span><input name="subject" maxlength="150" placeholder="Contoh: Matematika, Bahasa Inggris"></label>
+      </div>
+      <div class="form-section-heading form-section-spaced"><span class="filter-kicker">DETAIL PROGRAM</span><h2>Pilihan program &amp; jadwal</h2></div>
+      <div class="form-grid">
+        <label class="field field-wide"><span>Program yang dipilih <b>*</b></span><select id="registration-package" name="packageId" required><option value="">Pilih program</option></select></label>
+        <label class="field"><span>Metode belajar <b>*</b></span><select name="mode" required><option value="">Pilih metode</option><option value="online">Online</option><option value="offline">Offline / Tatap muka</option></select></label>
+        <label class="field"><span>Target durasi</span><select name="duration"><option value="fleksibel">Fleksibel / konsultasi</option><option value="1-3-bulan">1–3 bulan</option><option value="3-6-bulan">3–6 bulan</option><option value="lebih-6-bulan">Lebih dari 6 bulan</option></select></label>
+        <label class="field"><span>Jumlah siswa</span><select name="studentCount"><option value="1">1 siswa</option><option value="2-3">2–3 siswa</option><option value="4+">4 siswa atau lebih</option></select></label>
+        <label class="field"><span>Kurikulum</span><select name="curriculum"><option value="">Belum ditentukan</option><option value="merdeka">Kurikulum Merdeka</option><option value="nasional">Kurikulum Nasional</option><option value="internasional">Kurikulum Internasional</option><option value="lainnya">Lainnya</option></select></label>
+        <label class="field"><span>Provinsi</span><input name="province" maxlength="80" placeholder="Provinsi"></label>
+        <label class="field"><span>Kabupaten / Kota</span><input name="city" maxlength="100" placeholder="Kabupaten / Kota"></label>
+        <label class="field field-wide"><span>Preferensi jadwal belajar</span><input name="schedule" maxlength="150" placeholder="Contoh: Senin–Jumat setelah pukul 16.00"></label>
+        <label class="field field-wide"><span>Catatan kebutuhan belajar</span><textarea name="notes" rows="4" maxlength="1000" placeholder="Ceritakan target atau kebutuhan khusus siswa..."></textarea></label>
+      </div>
+      <label class="consent-field"><input type="checkbox" name="consent" required><span>Saya menyatakan data yang diisi benar dan menyetujui tim Cakrawala menghubungi saya terkait pendaftaran ini. <b>*</b></span></label>
+      <div class="form-error" id="registration-error" role="alert" hidden></div>
+      <button class="button button-primary button-large form-submit" type="submit" id="registration-submit"><span>Lihat Ringkasan Pendaftaran</span><i class="bx bx-right-arrow-alt"></i></button>
+      <p class="form-privacy-note"><i class="bx bx-info-circle"></i> Detail pendaftaran disiapkan sebagai pesan WhatsApp. Pesan hanya terkirim setelah Anda menekan tombol Kirim di WhatsApp.</p>
+    </form>
+    <aside class="registration-summary"><span class="filter-kicker">RINGKASAN PILIHAN</span><h2 id="summary-package">Pilih program terlebih dahulu</h2><p id="summary-description">Program yang dipilih dari halaman Paket &amp; Biaya akan tampil di sini.</p><div class="summary-divider"></div><div class="summary-row"><span>Metode</span><strong id="summary-mode">Belum dipilih</strong></div><div class="summary-row"><span>Jenjang</span><strong id="summary-level">Belum dipilih</strong></div><div class="summary-row"><span>Target durasi</span><strong id="summary-duration">Fleksibel</strong></div><div class="summary-price"><span>Biaya program</span><strong id="summary-price">Dikonfirmasi tim Cakrawala</strong></div><div class="summary-note"><i class="bx bx-info-circle"></i><span>Tim Cakrawala akan mengonfirmasi nominal final melalui WhatsApp sebelum pembayaran.</span></div></aside>
+  </div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main">
+  <div class="footer-brand"><a class="brand" href="index.html#beranda"><img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama"></a><p>Layanan edukasi personal, inovatif, dan terpadu untuk meraih prestasi terbaikmu bersama PT Indo Prestasi Utama.</p><div class="social-links" aria-label="Media sosial"><a href="mailto:cakrawalaeducentre@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a><a href="https://instagram.com/cakrawalaeducentre.id" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram"></i></a><a href="https://tiktok.com/@cakrawalaeducentre.id" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="bx bxl-tiktok"></i></a></div></div>
+  <div class="footer-column"><h3>Jelajahi</h3><a href="index.html#beranda">Beranda</a><a href="index.html#tentang-kami">Tentang Kami</a><a href="biaya.html">Paket &amp; Biaya</a><a href="index.html#artikel">Artikel</a></div>
+  <div class="footer-column"><h3>Program</h3><a href="biaya.html">Les Privat</a><a href="biaya.html?program=bimbel">Bimbel Pintar</a><a href="biaya.html?program=seleksi">Persiapan Seleksi</a></div>
+  <div class="footer-column footer-contact"><h3>Hubungi kami</h3><a href="mailto:cakrawalaeducentre@gmail.com">cakrawalaeducentre@gmail.com</a><a href="https://wa.me/6281324868790"><i class="bx bxl-whatsapp" aria-hidden="true"></i> 0813-2486-8790</a><span>Jalan Hirup Raya No. 10 Pintu C1,<br>Tambun Selatan, Bekasi 17510</span></div>
+</div><div class="container footer-bottom"><span>© 2026 PT Indo Prestasi Utama — Cakrawala EduCentre. All right reserved.</span></div></footer>
+</body>
+</html>

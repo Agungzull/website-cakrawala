@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Cakrawala EduCentre
 
-## Getting Started
+This Next.js app serves the existing Cakrawala static website from `public/`.
+The original HTML/CSS/JavaScript source remains in the sibling
+`cakrawala-educentre-frontend` folder.
 
-First, run the development server:
+## Run locally
 
-```bash
+```powershell
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. The `/` route redirects to `/index.html`.
+Existing pages such as `/biaya.html`, `/pendaftaran.html`, and
+`/pembayaran.html` are served from `public/`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Refresh the website copy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+After updating the original website folder, copy its public files into this
+project's `public` folder from this directory:
 
-## Learn More
+```powershell
+$source = "..\..\cakrawala-educentre-frontend"
+Get-ChildItem $source -File |
+  Where-Object { $_.Extension -in @(".html", ".js", ".css", ".json", ".png", ".svg") } |
+  Copy-Item -Destination ".\public" -Force
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Registration and payment flow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The registration form creates a WhatsApp message with the submitted details.
+The visitor must press **Send** in WhatsApp; the website does not store the
+registration on a server. The payment page displays the static QRIS image, but
+the admin must confirm the final amount and verify payment manually.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Do not treat the WhatsApp draft, QR display, or a customer-provided receipt as
+automatic payment confirmation. Do not enter real student data in a test site.
 
-## Deploy on Vercel
+## Validate and build
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```powershell
+npm run lint
+npm run build
+```

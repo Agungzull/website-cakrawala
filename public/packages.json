@@ -1,0 +1,127 @@
+{
+  "currency": "IDR",
+  "packages": [
+    {
+      "id": "les-privat-personal",
+      "name": "Les Privat Personal",
+      "category": "les-privat",
+      "tag": "Pendampingan personal",
+      "description": "Pendampingan belajar yang disesuaikan dengan jenjang, mata pelajaran, dan target siswa.",
+      "levels": [
+        "pre-school",
+        "sd",
+        "smp",
+        "sma",
+        "university"
+      ],
+      "features": [
+        "Pilihan online maupun offline",
+        "Materi mengikuti kebutuhan belajar",
+        "Jadwal dikonsultasikan bersama tim"
+      ],
+      "price": null,
+      "price_label": "Konsultasi biaya",
+      "modes": [
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "bimbel-pintar-cakrawala",
+      "name": "Bimbel Pintar Cakrawala",
+      "category": "bimbel",
+      "tag": "Belajar terarah",
+      "description": "Program bimbingan belajar untuk mendukung proses belajar dan pemahaman materi sekolah.",
+      "levels": [
+        "sd",
+        "smp",
+        "sma"
+      ],
+      "features": [
+        "Pendampingan sesuai jenjang",
+        "Materi disesuaikan kebutuhan",
+        "Pilihan metode belajar fleksibel"
+      ],
+      "price": null,
+      "price_label": "Konsultasi biaya",
+      "modes": [
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "english-international-course",
+      "name": "English & International Course",
+      "category": "bahasa",
+      "tag": "Bahasa & internasional",
+      "description": "Program pengembangan kemampuan bahasa Inggris dan kebutuhan pembelajaran internasional.",
+      "levels": [
+        "pre-school",
+        "sd",
+        "smp",
+        "sma",
+        "university"
+      ],
+      "features": [
+        "Program sesuai tingkat kemampuan",
+        "Target belajar dapat disesuaikan",
+        "Online maupun offline"
+      ],
+      "price": null,
+      "price_label": "Konsultasi biaya",
+      "modes": [
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "persiapan-ptn-kedinasan",
+      "name": "Persiapan PTN & Kedinasan",
+      "category": "seleksi",
+      "tag": "Persiapan seleksi",
+      "description": "Pendampingan persiapan seleksi perguruan tinggi negeri dan sekolah kedinasan.",
+      "levels": [
+        "sma",
+        "alumni",
+        "university"
+      ],
+      "features": [
+        "Target seleksi dibahas saat konsultasi",
+        "Materi mengikuti kebutuhan persiapan",
+        "Jadwal belajar fleksibel"
+      ],
+      "price": null,
+      "price_label": "Konsultasi biaya",
+      "modes": [
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "program-khusus-cakrawala",
+      "name": "Program Khusus Cakrawala",
+      "category": "khusus",
+      "tag": "Program lainnya",
+      "description": "Untuk kebutuhan HyperCamp, kegiatan pendidikan, kerja sama, dan layanan khusus lainnya.",
+      "levels": [
+        "pre-school",
+        "sd",
+        "smp",
+        "sma",
+        "alumni",
+        "university"
+      ],
+      "features": [
+        "Kebutuhan dibahas secara personal",
+        "Rancangan program sesuai tujuan",
+        "Konsultasi dengan tim Cakrawala"
+      ],
+      "price": null,
+      "price_label": "Konsultasi biaya",
+      "modes": [
+        "online",
+        "offline"
+      ]
+    }
+  ]
+}

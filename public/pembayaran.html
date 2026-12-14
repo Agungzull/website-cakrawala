@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ringkasan pendaftaran dan informasi pembayaran QRIS Cakrawala EduCentre.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Pembayaran — Cakrawala EduCentre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="transactions.css">
+  <script src="app.js" defer></script><script src="pembayaran.js" defer></script>
+  <link rel="stylesheet" href="chat-system.css">
+  <script src="chat-widget.js" defer></script>
+</head>
+<body class="transaction-page">
+<header class="site-header">
+  <nav class="navbar container" aria-label="Navigasi utama">
+    <a class="brand" href="index.html#beranda" aria-label="Cakrawala EduCentre, beranda"><img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Buka menu"><span></span><span></span><span></span></button>
+    <div class="nav-menu" id="primary-menu">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html#beranda">Beranda</a>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Tentang <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#tentang-kami">Profil Kami</a><a href="index.html#keunggulan">Keunggulan</a><a href="index.html#legalitas">Legalitas Perusahaan</a></div></div>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Program <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#program">Program &amp; Layanan</a><a href="biaya.html">Paket &amp; Biaya</a><a href="index.html#pengajar">Pengajar</a><a href="index.html#area">Kerja Sama Sekolah</a></div></div>
+        <div class="nav-item"><button class="nav-link nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Informasi <i class="bx bx-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown"><a href="index.html#testimoni">Testimoni</a><a href="index.html#artikel">Artikel &amp; Berita</a></div></div>
+        <a class="nav-link" href="index.html#toko">Toko</a>
+      </div>
+      <div class="nav-actions"><a class="button button-primary button-small" href="biaya.html">Mulai belajar <span aria-hidden="true">→</span></a></div>
+    </div>
+  </nav>
+</header>
+<main class="payment-page-main">
+  <section class="payment-heading"><div class="container">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> RINGKASAN PENDAFTARAN</span>
+    <h1>Satu langkah lagi untuk memulai <span>belajar.</span></h1>
+    <p>Periksa ringkasan pendaftaran dan hubungi admin melalui WhatsApp untuk mengonfirmasi nominal sebelum membayar dengan QRIS.</p>
+    <div class="flow-steps"><span class="flow-step done"><b>1</b> Pilih paket</span><i class="bx bx-chevron-right"></i><span class="flow-step done"><b>2</b> Isi formulir</span><i class="bx bx-chevron-right"></i><span class="flow-step active"><b>3</b> Pembayaran</span></div>
+  </div></section>
+
+  <section class="payment-section">
+    <div class="payment-demo-layout" id="payment-demo-layout" hidden>
+      <section class="payment-card payment-card-main">
+        <div class="payment-status-pill pending" id="payment-status-pill"><span class="status-dot"></span><span id="payment-status-label">Pendaftaran belum tersedia</span></div>
+        <div class="payment-amount-label">Total pembayaran</div>
+        <div class="payment-amount" id="payment-amount">Dikonfirmasi admin</div>
+        <div class="qr-demo-wrap">
+          <div class="qr-demo-label"><i class="bx bx-info-circle"></i> QRIS STATIS — VERIFIKASI MANUAL</div>
+          <img class="qr-demo-image" src="QRIS.png" alt="Kode QRIS Cakrawala EduCentre untuk pembayaran yang diverifikasi manual">
+        </div>
+        <p class="qr-caption">Jangan membayar sebelum admin mengonfirmasi nominal tagihan. Setelah membayar, kirim bukti dan nomor pendaftaran melalui WhatsApp agar pembayaran dapat dicocokkan secara manual.</p>
+        <div class="payment-order-row"><span>Nomor pendaftaran</span><strong id="payment-order-id">-</strong></div>
+        <div class="payment-status-message" id="payment-status-message" role="status">Ringkasan pendaftaran disimpan sementara di browser ini. Pesan WhatsApp belum terkirim sampai Anda menekan tombol Kirim di WhatsApp.</div>
+        <div class="payment-actions payment-actions-stack">
+          <a class="button button-primary" id="payment-whatsapp" href="https://wa.me/6281324868790" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i> Kirim data pendaftaran ke WhatsApp</a>
+          <a class="button button-outline" id="payment-proof-whatsapp" href="https://wa.me/6281324868790" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i> Konfirmasi pembayaran / kirim bukti</a>
+          <a class="button button-outline" href="biaya.html"><i class="bx bx-arrow-back"></i> Kembali ke pilihan paket</a>
+        </div>
+        <p class="payment-security"><i class="bx bx-shield-quarter"></i> Data tidak tersimpan di server. QRIS ini tidak mengirim status pembayaran otomatis; admin akan memeriksa transaksi secara manual.</p>
+      </section>
+
+      <aside class="payment-summary-card">
+        <span class="filter-kicker">DETAIL PENDAFTARAN</span>
+        <h2 id="payment-package-name">Belum ada paket dipilih</h2>
+        <p id="payment-package-description">Pilih paket dan lengkapi formulir untuk melihat ringkasan di sini.</p>
+        <div class="summary-divider"></div>
+        <div class="summary-row"><span>Nama siswa</span><strong id="payment-student-name">-</strong></div>
+        <div class="summary-row"><span>Orang tua / wali</span><strong id="payment-parent-name">-</strong></div>
+        <div class="summary-row"><span>Metode belajar</span><strong id="payment-mode">-</strong></div>
+        <div class="summary-row"><span>Jenjang</span><strong id="payment-level">-</strong></div>
+        <div class="summary-row"><span>Durasi</span><strong id="payment-duration">-</strong></div>
+        <div class="summary-note"><i class="bx bx-info-circle"></i><span>Ringkasan ini disimpan sementara di browser yang sama. Informasi pembayaran diverifikasi manual.</span></div>
+      </aside>
+    </div>
+    <div class="payment-demo-empty" id="payment-demo-empty" hidden>
+      <div class="success-icon"><i class="bx bx-file"></i></div>
+      <h2>Data pendaftaran belum ditemukan.</h2>
+      <p>Silakan isi formulir pendaftaran terlebih dahulu. Jika baru saja mengirim formulir, coba kembali dari halaman tersebut.</p>
+      <a class="button button-primary" href="biaya.html">Lihat Paket &amp; Biaya</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-main">
+  <div class="footer-brand"><a class="brand" href="index.html#beranda"><img src="logo.png" alt="Logo Cakrawala EduCentre" class="logo-utama"></a><p>Layanan edukasi personal, inovatif, dan terpadu untuk meraih prestasi terbaikmu bersama PT Indo Prestasi Utama.</p><div class="social-links" aria-label="Media sosial"><a href="mailto:cakrawalaeducentre@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a><a href="https://instagram.com/cakrawalaeducentre.id" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram"></i></a><a href="https://tiktok.com/@cakrawalaeducentre.id" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="bx bxl-tiktok"></i></a></div></div>
+  <div class="footer-column"><h3>Jelajahi</h3><a href="index.html#beranda">Beranda</a><a href="index.html#tentang-kami">Tentang Kami</a><a href="biaya.html">Paket &amp; Biaya</a><a href="index.html#artikel">Artikel</a></div>
+  <div class="footer-column"><h3>Program</h3><a href="biaya.html">Les Privat</a><a href="biaya.html?program=bimbel">Bimbel Pintar</a><a href="biaya.html?program=seleksi">Persiapan Seleksi</a></div>
+  <div class="footer-column footer-contact"><h3>Hubungi kami</h3><a href="mailto:cakrawalaeducentre@gmail.com">cakrawalaeducentre@gmail.com</a><a href="https://wa.me/6281324868790"><i class="bx bxl-whatsapp" aria-hidden="true"></i> 0813-2486-8790</a><span>Jalan Hirup Raya No. 10 Pintu C1,<br>Tambun Selatan, Bekasi 17510</span></div>
+</div><div class="container footer-bottom"><span>© 2026 PT Indo Prestasi Utama — Cakrawala EduCentre. All right reserved.</span></div></footer>
+</body>
+</html>

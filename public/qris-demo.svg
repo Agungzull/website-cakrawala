@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 330" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi kode QRIS demo</title>
+  <desc id="desc">Pola QR dekoratif yang tidak berisi informasi pembayaran dan tidak dapat dipindai.</desc>
+  <rect width="330" height="330" rx="12" fill="#fff"/>
+  <g fill="#142b4d">
+    <!-- finder patterns -->
+    <path d="M24 24h84v84H24zM36 36v60h60V36z"/>
+    <path fill="#fff" d="M48 48h36v36H48z"/>
+    <path d="M60 60h12v12H60z"/>
+    <path d="M222 24h84v84h-84zM234 36v60h60V36z"/>
+    <path fill="#fff" d="M246 48h36v36h-36z"/>
+    <path d="M258 60h12v12h-12z"/>
+    <path d="M24 222h84v84H24zM36 234v60h60v-60z"/>
+    <path fill="#fff" d="M48 246h36v36H48z"/>
+    <path d="M60 258h12v12H60z"/>
+    <!-- decorative modules -->
+    <path d="M126 24h12v12h-12zM150 24h12v12h-12zM174 24h12v12h-12zM126 48h12v12h-12zM150 60h12v12h-12zM174 48h12v12h-12zM126 84h12v12h-12zM162 84h12v12h-12zM186 72h12v12h-12z"/>
+    <path d="M24 126h12v12H24zM48 126h12v12H48zM72 126h12v12H72zM96 126h12v12H96zM24 150h12v12H24zM60 150h12v12H60zM84 162h12v12H84zM36 186h12v12H36zM72 186h12v12H72zM96 174h12v12H96z"/>
+    <path d="M126 126h12v12h-12zM150 126h12v12h-12zM174 126h12v12h-12zM198 126h12v12h-12zM222 126h12v12h-12zM246 126h12v12h-12zM282 126h12v12h-12z"/>
+    <path d="M126 150h12v12h-12zM162 150h12v12h-12zM198 150h12v12h-12zM234 150h12v12h-12zM270 150h12v12h-12zM306 150h12v12h-12z"/>
+    <path d="M126 174h12v12h-12zM150 174h12v12h-12zM186 174h12v12h-12zM210 174h12v12h-12zM246 174h12v12h-12zM282 174h12v12h-12z"/>
+    <path d="M126 198h12v12h-12zM162 198h12v12h-12zM186 198h12v12h-12zM222 198h12v12h-12zM258 198h12v12h-12zM294 198h12v12h-12z"/>
+    <path d="M126 222h12v12h-12zM150 234h12v12h-12zM174 222h12v12h-12zM198 234h12v12h-12zM222 246h12v12h-12zM246 222h12v12h-12zM270 234h12v12h-12zM294 222h12v12h-12z"/>
+    <path d="M126 258h12v12h-12zM150 270h12v12h-12zM174 258h12v12h-12zM198 282h12v12h-12zM222 270h12v12h-12zM246 282h12v12h-12zM270 258h12v12h-12zM294 282h12v12h-12z"/>
+    <path d="M114 102h12v12h-12zM138 102h12v12h-12zM162 102h12v12h-12zM186 102h12v12h-12zM210 102h12v12h-12zM234 102h12v12h-12zM258 102h12v12h-12z"/>
+  </g>
+  <rect x="102" y="143" width="126" height="44" rx="8" fill="#fff" stroke="#fd651e" stroke-width="3"/>
+  <text x="165" y="171" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="2" fill="#fd651e">DEMO</text>
+  <text x="165" y="321" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#64748b">SAMPLE ONLY • NOT A PAYMENT CODE</text>
+</svg>
